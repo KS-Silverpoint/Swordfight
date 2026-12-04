@@ -1,4 +1,4 @@
-package zenovra.swordfight.net
+package zenovra.swordfight.net.other
 
 import net.minecraft.world.effect.MobEffectInstance
 import net.minecraft.world.effect.MobEffects

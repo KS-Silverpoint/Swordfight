@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "swordfight",
 	"version": "${version}",
-	"name": "SwordFight",
+	"name": "swordfight",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
 		"Me!"
@@ -17,7 +17,7 @@
 	"entrypoints": {
 		"main": [
 			{
-				"value": "zenovra.swordfight.net.SwordFight",
+				"value": "zenovra.swordfight.net.other.SwordFight",
 				"adapter": "kotlin"
 			}
 		],
@@ -25,7 +25,8 @@
 			{
 				"value": "zenovra.swordfight.net.client.SwordFightClient",
 				"adapter": "kotlin"
-			}
+			},
+			"zenovra.swordfight.net.client.HudRenderingEntrypoint"
 		]
 	},
 	"mixins": [

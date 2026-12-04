@@ -1,7 +1,6 @@
-package zenovra.swordfight.net
+package zenovra.swordfight.net.other_sword_abilities
 
 
-import kotlinx.coroutines.time.delay
 import net.minecraft.world.effect.MobEffectInstance
 import net.minecraft.world.effect.MobEffects
 import net.minecraft.world.entity.LivingEntity
@@ -14,7 +13,6 @@ import net.minecraft.server.level.ServerPlayer
 import net.minecraft.world.InteractionHand
 import net.minecraft.world.InteractionResult
 import net.minecraft.world.entity.player.Player
-import net.minecraft.world.item.Item.TooltipContext
 import net.minecraft.world.item.component.TooltipDisplay
 import net.minecraft.world.level.Level
 import java.util.function.Consumer
@@ -25,7 +23,6 @@ import net.minecraft.sounds.SoundSource
 import net.minecraft.ChatFormatting
 import net.minecraft.network.protocol.game.ClientboundSetTitleTextPacket
 import net.minecraft.network.protocol.game.ClientboundSetTitlesAnimationPacket
-import kotlinx.coroutines.delay
 import net.minecraft.network.protocol.game.ClientboundSetSubtitleTextPacket
 
 

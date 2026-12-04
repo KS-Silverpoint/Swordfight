@@ -1,4 +1,4 @@
-package zenovra.swordfight.net
+package zenovra.swordfight.net.other
 
 object DelayedTasks {
     private class Task(var ticksLeft: Int, val action: () -> Unit)

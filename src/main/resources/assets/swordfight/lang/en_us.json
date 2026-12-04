@@ -20,8 +20,8 @@
   "item.swordfight.sams_sword.desc": "Contains the pure wrath of the gods",
   "item.swordfight.broken_stick": "Art's little stick (ADMIN)",
   //creative tabs//
-  "creativeTab.warforgedswords": "Warforged Swords",
-  "creativeTab.warforgeditems": "Warforged Items",
+  "creativeTab.swordfightswords": "Warforged Swords",
+  "creativeTab.swordfightitems": "Warforged Items",
   "item.swordfight.spacer": "",
   //enhanced swords//
   "item.swordfight.echo_of_the_void": "Echo Of The Void",

@@ -1,4 +1,4 @@
-package zenovra.swordfight.net
+package zenovra.swordfight.net.other
 
 import net.fabricmc.api.ModInitializer
 import net.minecraft.resources.Identifier

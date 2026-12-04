@@ -1,8 +1,7 @@
-package zenovra.swordfight.net
+package zenovra.swordfight.net.quest_sword_abilities
 
 import net.minecraft.core.particles.DustParticleOptions
 import net.minecraft.util.Mth
-import net.minecraft.core.particles.ParticleTypes
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
 import net.minecraft.sounds.SoundSource
@@ -18,7 +17,6 @@ import net.minecraft.world.phys.HitResult
 import net.minecraft.world.item.ItemStack
 import net.minecraft.world.item.TooltipFlag
 import net.minecraft.network.chat.Component
-import net.minecraft.world.item.Item.TooltipContext
 import net.minecraft.world.item.component.TooltipDisplay
 import java.util.function.Consumer
 

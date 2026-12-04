@@ -1,4 +1,4 @@
-package zenovra.swordfight.net
+package zenovra.swordfight.net.other
 
 import net.minecraft.resources.ResourceKey
 import net.minecraft.server.level.ServerLevel

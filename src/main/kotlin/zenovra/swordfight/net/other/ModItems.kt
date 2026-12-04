@@ -1,4 +1,4 @@
-package zenovra.swordfight.net
+package zenovra.swordfight.net.other
 
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab
 import net.minecraft.core.registries.BuiltInRegistries
@@ -12,74 +12,102 @@ import net.minecraft.world.item.Item
 import net.minecraft.core.Registry
 import net.minecraft.core.component.DataComponents
 import net.minecraft.nbt.CompoundTag
-import net.minecraft.world.item.MinecartItem
 import net.minecraft.world.item.ToolMaterial
 import net.minecraft.world.item.Rarity
 import net.minecraft.world.item.component.CustomData
+import zenovra.swordfight.net.other_sword_abilities.BrokenStick
+import zenovra.swordfight.net.other_sword_abilities.EchoOfTheVoid
+import zenovra.swordfight.net.other_sword_abilities.EmptyAbility
+import zenovra.swordfight.net.other_sword_abilities.SamsSword
+import zenovra.swordfight.net.quest_sword_abilities.BadOmensWrath
+import zenovra.swordfight.net.quest_sword_abilities.BaneOfTheVoid
+import zenovra.swordfight.net.quest_sword_abilities.HeavensWrath
+import zenovra.swordfight.net.quest_sword_abilities.PrismaticBlade
+import zenovra.swordfight.net.quest_sword_abilities.ShardOfOblivion
 
 object ModItems {
     //quest & admin weapons
     val Heavens_Wrath: Item = register ("heavens_wrath") { props ->
-        HeavensWrath(props
-            .sword(ToolMaterial.DIAMOND, 5.0f, -1.75f)
-            .enchantable(10)
-            .rarity(Rarity.EPIC))
+        HeavensWrath(
+            props
+                .sword(ToolMaterial.DIAMOND, 5.0f, -1.75f)
+                .enchantable(10)
+                .rarity(Rarity.EPIC)
+        )
     }
     val Bad_Omens_Wrath: Item = register ("bad_omens_wrath") { props ->
-        BadOmensWrath(props
-            .sword(ToolMaterial.NETHERITE, 6.6f, -2.6f)
-            .enchantable(10)
-            .rarity(Rarity.EPIC))
+        BadOmensWrath(
+            props
+                .sword(ToolMaterial.NETHERITE, 6.6f, -2.6f)
+                .enchantable(10)
+                .rarity(Rarity.EPIC)
+        )
     }
     val Bane_Of_The_Void: Item = register ("bane_of_the_void") { props ->
-        BaneOfTheVoid(props
-            .sword(ToolMaterial.DIAMOND, 6.6f, -2.6f)
-            .enchantable(10)
-            .rarity(Rarity.EPIC))
+        BaneOfTheVoid(
+            props
+                .sword(ToolMaterial.DIAMOND, 6.6f, -2.6f)
+                .enchantable(10)
+                .rarity(Rarity.EPIC)
+        )
     }
     val Prismatic_Blade: Item = register ("prismatic_blade") { props ->
-        PrismaticBlade(props
-            .sword(ToolMaterial.DIAMOND, 6.5f, -2.3f)
-            .enchantable(10)
-            .rarity(Rarity.EPIC))
+        PrismaticBlade(
+            props
+                .sword(ToolMaterial.DIAMOND, 6.5f, -2.3f)
+                .enchantable(10)
+                .rarity(Rarity.EPIC)
+        )
     }
     val Sams_Sword: Item = register ("sams_sword") { props ->
-        SamsSword(props
-            .sword(ToolMaterial.DIAMOND, 6.6f, -2.6f)
-            .enchantable(10)
-            .rarity(Rarity.EPIC))
+        SamsSword(
+            props
+                .sword(ToolMaterial.DIAMOND, 6.6f, -2.6f)
+                .enchantable(10)
+                .rarity(Rarity.EPIC)
+        )
     }
     val Broken_Stick: Item = register ("broken_stick") { props ->
-        BrokenStick(props
-            .sword(ToolMaterial.DIAMOND, 60.9f, -0.1f)
-            .enchantable(10)
-            .rarity(Rarity.EPIC))
+        BrokenStick(
+            props
+                .sword(ToolMaterial.DIAMOND, 60.9f, -0.1f)
+                .enchantable(10)
+                .rarity(Rarity.EPIC)
+        )
     }
     val Shard_of_Oblivion: Item = register("shard_of_oblivion") { props ->
-        ShardOfOblivion(props
-            .sword(ToolMaterial.NETHERITE, 7.5f, -3.25f)
-            .enchantable(10)
-            .rarity(Rarity.EPIC))
+        ShardOfOblivion(
+            props
+                .sword(ToolMaterial.NETHERITE, 7.5f, -3.25f)
+                .enchantable(10)
+                .rarity(Rarity.EPIC)
+        )
 
     }
     //weakened weapons
     val Echo_Of_The_Void: Item = register("echo_of_the_void") { props ->
-        EchoOfTheVoid(props
-            .sword(ToolMaterial.DIAMOND, 4.0f, -3f)
-            .enchantable(10)
-            .rarity(Rarity.RARE))
+        EchoOfTheVoid(
+            props
+                .sword(ToolMaterial.DIAMOND, 4.0f, -3f)
+                .enchantable(10)
+                .rarity(Rarity.RARE)
+        )
     }
     val Enhanced_Diamond_Sword: Item = register("enhanced_diamond_sword") { props ->
-        EmptyAbility(props
-            .sword(ToolMaterial.DIAMOND, 4.0f, -2.3f)
-            .enchantable(10)
-            .rarity(Rarity.RARE))
+        EmptyAbility(
+            props
+                .sword(ToolMaterial.DIAMOND, 4.0f, -2.3f)
+                .enchantable(10)
+                .rarity(Rarity.RARE)
+        )
     }
     val Enhanced_Netherite_Sword: Item = register("enhanced_netherite_sword") { props ->
-        EmptyAbility(props
-            .sword(ToolMaterial.NETHERITE, 4.0f, -2.5f)
-            .enchantable(10)
-            .rarity(Rarity.RARE))
+        EmptyAbility(
+            props
+                .sword(ToolMaterial.NETHERITE, 4.0f, -2.5f)
+                .enchantable(10)
+                .rarity(Rarity.RARE)
+        )
     }
     //items
     val Zorn: Item = register("zorn")
@@ -119,7 +147,7 @@ object ModCreativeTabs {
 
     val SWORDFIGHT_TAB: CreativeModeTab = FabricCreativeModeTab.builder()
         .icon { ItemStack(ModItems.Heavens_Wrath) }
-        .title(Component.translatable("creativeTab.warforgedswords"))
+        .title(Component.translatable("creativeTab.swordfightswords"))
         .displayItems { _, output ->
             var n = 0
             fun gap(count: Int) = repeat(count) { output.accept(spacer(n++)) }
@@ -139,7 +167,7 @@ object ModCreativeTabs {
         .build()
     val SWORDFIGHTITEMS_TAB: CreativeModeTab = FabricCreativeModeTab.builder()
         .icon { ItemStack(ModItems.Orb_Of_Eisenport) }
-        .title(Component.translatable("creativeTab.warforgeditems"))
+        .title(Component.translatable("creativeTab.swordfightitems"))
         .displayItems { _, output ->
             var n = 0
             fun gap(count: Int) = repeat(count) { output.accept(spacer(n++)) }
