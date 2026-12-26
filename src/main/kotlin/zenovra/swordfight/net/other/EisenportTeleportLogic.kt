@@ -10,6 +10,7 @@ import net.minecraft.server.level.ServerPlayer
 import net.minecraft.world.InteractionResult
 import net.minecraft.world.level.portal.TeleportTransition
 import net.minecraft.world.phys.Vec3
+import net.minecraft.world.InteractionHand
 
 object EisenportTeleportLogic {
 
@@ -74,5 +75,6 @@ object EisenportTeleportLogic {
         }
 
         return InteractionResult.SUCCESS
+
     }
 }

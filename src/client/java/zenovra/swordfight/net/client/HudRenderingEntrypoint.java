@@ -40,14 +40,15 @@ public class HudRenderingEntrypoint implements ClientModInitializer {
         String id = BuiltInRegistries.ITEM.getKey(stack.getItem()).getPath();
 
         int totalTicks = switch (id) {
+            // swords
             case "bane_of_the_void" -> 20;
             case "bad_omens_wrath" -> 240;
             case "prismatic_blade" -> 20;
             case "heavens_wrath" -> 40;
-
             case "echo_of_the_void" -> 100;
-
             case "sams_sword" -> 100;
+            // items
+            case "orb_of_eisenport" -> 240;
 
             default -> 0;
         };
