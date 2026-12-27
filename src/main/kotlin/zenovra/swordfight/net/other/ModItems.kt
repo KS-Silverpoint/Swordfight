@@ -115,9 +115,11 @@ object ModItems {
     val Ochs: Item = register("ochs")
     val Spacer: Item = register("spacer")
     val Ice_Shard: Item = register("ice_shard")
+    val Effect_Crystal: Item = register("effect_crystal")
     val Orb_Of_Eisenport: Item = register("orb_of_eisenport") { props ->
         eisenportteleport(props.stacksTo(1))
     }
+
     private fun register(name: String, factory: (Item.Properties) -> Item = ::Item): Item {
         val key = ResourceKey.create(
             Registries.ITEM,
@@ -174,9 +176,11 @@ object ModCreativeTabs {
             output.accept(ModItems.Zorn)
             output.accept(ModItems.Vom)
             output.accept(ModItems.Ochs)
-            gap(7)
+            gap(6)
             output.accept(ModItems.Ice_Shard)
             output.accept(ModItems.Orb_Of_Eisenport)
+            gap(7)
+            output.accept(ModItems.Effect_Crystal)
         }
         .build()
 

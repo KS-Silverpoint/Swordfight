@@ -65,4 +65,5 @@ public class HudRenderingEntrypoint implements ClientModInitializer {
         graphics.text(client.font, text, x, y, 0xFFFFFFFF, true);
 
     }
+
 }

@@ -15,6 +15,7 @@ object SwordFight : ModInitializer {
 		ModCommands.init()
 
 		LOGGER.info("Hello Fabric world!")
+		EffectPayload.register()
 	}
 
 	fun id(path: String): Identifier
