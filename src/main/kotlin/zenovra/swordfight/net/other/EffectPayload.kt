@@ -53,7 +53,7 @@ data class EffectPayload(val choice: Int) : CustomPacketPayload {
                 val current = player.getEffect(effect)
                 if (holding && effect == chosen) {
                     if (current == null || current.duration < 220) {
-                        player.addEffect(MobEffectInstance(effect, 240, 0, true, false, true))
+                        player.addEffect(MobEffectInstance(effect, 240, 1, true, false, true))
                     }
                 } else if (current != null && current.isAmbient && current.duration <= 240) {
                     player.removeEffect(effect)

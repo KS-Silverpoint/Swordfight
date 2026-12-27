@@ -9,38 +9,49 @@ import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking
 import zenovra.swordfight.net.other.EffectPayload
 import net.minecraft.client.renderer.RenderPipelines
 import net.minecraft.resources.Identifier
+import net.minecraft.client.gui.components.Tooltip
 
 class EffectCrystalGUI : Screen(Component.literal("Effect Crystal")) {
     private val choices = listOf(
         "Haste" to "haste",
         "Speed" to "speed",
         "Strength" to "strength",
-        "Fire Res" to "fire_resistance",
+        "Fire Resistance" to "fire_resistance"
     )
 
-    private fun buttonY(i: Int) = height / 2 - 42 + i * 24
+    // 2x2 grid
+    private fun buttonX(i: Int) = width / 2 - 26 + (i % 2) * 28
+    private fun buttonY(i: Int) = height / 2 - 20 + (i / 2) * 28
 
     override fun init() {
         choices.forEachIndexed { i, (name, _) ->
             addRenderableWidget(
-                Button.builder(Component.literal(name)) {
+                Button.builder(Component.empty()) {
                     ClientPlayNetworking.send(EffectPayload(i))
-                }.bounds(width / 2 - 60, buttonY(i), 120, 20).build()
+                }
+                    .bounds(buttonX(i), buttonY(i), 24, 24)
+                    .tooltip(Tooltip.create(Component.literal(name)))
+                    .build()
             )
         }
     }
 
     override fun extractRenderState(g: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, delta: Float) {
-        g.fill(width / 2 - 70, height / 2 - 70, width / 2 + 70, height / 2 + 60, 0xCC202020.toInt())
+        // vanilla panel, stretched to fit
+        g.blitSprite(
+            RenderPipelines.GUI_TEXTURED,
+            Identifier.withDefaultNamespace("recipe_book/overlay_recipe"),
+            width / 2 - 50, height / 2 - 42, 100, 84
+        )
         super.extractRenderState(g, mouseX, mouseY, delta)
-        g.centeredText(font, title, width / 2, height / 2 - 60, -1)
+        // dark grey text with no shadow, like the inventory
+        g.text(font, title, width / 2 - font.width(title) / 2, height / 2 - 34, 0xFF404040.toInt(), false)
 
-        // icons go after super so they're drawn over the buttons
         choices.forEachIndexed { i, (_, id) ->
             g.blitSprite(
                 RenderPipelines.GUI_TEXTURED,
                 Identifier.withDefaultNamespace("mob_effect/$id"),
-                width / 2 - 57, buttonY(i) + 1, 18, 18
+                buttonX(i) + 3, buttonY(i) + 3, 18, 18
             )
         }
     }
